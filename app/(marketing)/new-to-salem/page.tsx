@@ -33,19 +33,25 @@ const serviceTimes = [
   },
   {
     day: 'Every Monday',
-    time: '12am – 1am',
-    name: 'Prophetic Prayer',
-    note: 'Contact admin for venue details · 7pm – 6pm',
+    time: '7pm – 8pm',
+    name: 'Encounters Prayers',
+    note: 'Online via Zoom',
+  },
+  {
+    day: 'Every Wednesday',
+    time: '10am – 4pm',
+    name: 'Revival Prayers',
+    note: 'In the Sanctuary',
   },
   {
     day: 'Every Wednesday',
     time: '7pm – 8pm',
-    name: 'KDF and SCF Fellowship',
+    name: 'KDF Fellowship · Salem Campus Fellowship (SCF)',
   },
   {
     day: 'Every Third Friday of The Month',
-    time: '7pm – 5am',
-    name: 'All Night Service',
+    time: '8pm – 11pm',
+    name: 'Intense Prayer Night',
   },
   {
     day: 'Every Third Saturday of The Month',
@@ -391,93 +397,6 @@ export default function NewToSalemPage() {
         </div>
       </section>
 
-      <Divider variant="gold" />
-
-      {/* ── COMMUNITY ── */}
-      <section
-        aria-labelledby="community-heading"
-        className="relative overflow-hidden"
-        style={{ minHeight: '60vh' }}
-      >
-        <Image
-          src="/images/hero.jpg"
-          alt=""
-          fill
-          className="object-cover object-[center_30%]"
-          sizes="100vw"
-          style={{ filter: 'grayscale(80%) brightness(0.22)' }}
-          aria-hidden
-        />
-
-        {/* Purple tint */}
-        <div
-          aria-hidden
-          className="absolute inset-0"
-          style={{
-            background:
-              'linear-gradient(180deg, rgba(14,0,16,0.75) 0%, rgba(110,36,105,0.55) 50%, rgba(14,0,16,0.85) 100%)',
-          }}
-        />
-
-        {/* Decorative star-burst */}
-        <svg
-          aria-hidden
-          viewBox="0 0 400 400"
-          className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] opacity-[0.05] pointer-events-none"
-          fill="none"
-          stroke="var(--gold)"
-          strokeWidth="1"
-        >
-          {Array.from({ length: 16 }).map((_, i) => {
-            const angle = (i * 22.5 * Math.PI) / 180
-            return (
-              <line
-                key={i}
-                x1={200}
-                y1={200}
-                x2={200 + 195 * Math.sin(angle)}
-                y2={200 - 195 * Math.cos(angle)}
-              />
-            )
-          })}
-          <circle cx="200" cy="200" r="195" />
-          <circle cx="200" cy="200" r="120" />
-          <circle cx="200" cy="200" r="60" />
-        </svg>
-
-        <div id="community" className="relative z-10 max-w-[1280px] mx-auto px-[52px] max-md:px-6 py-[120px] max-md:py-20 flex flex-col items-center text-center">
-          <RevealWrapper>
-            <SectionEyebrow className="justify-center mb-6 max-md:before:hidden max-md:text-center" style={{ color: 'rgba(255,255,255,0.6)' }}>
-              Get Involved
-            </SectionEyebrow>
-            <h2
-              id="community-heading"
-              className="section-h2 mb-6"
-            >
-              Community.
-            </h2>
-            <p className="font-body text-[17px] text-white/70 max-w-lg mb-10 leading-relaxed">
-              Become a part of the Salem community and join one of our teams —
-              serving, growing, and making a difference together.
-            </p>
-            <div
-              className="inline-flex items-center gap-3 px-9 py-4 font-display text-[11px] font-bold tracking-[2.5px] uppercase"
-              style={{
-                background: 'rgba(147,50,143,0.25)',
-                border: '1px solid rgba(147,50,143,0.5)',
-                color: 'rgba(255,255,255,0.6)',
-              }}
-            >
-              <span
-                className="w-2 h-2 rounded-full animate-pulse"
-                style={{ background: 'var(--gold)' }}
-                aria-hidden
-              />
-              Coming Soon
-            </div>
-          </RevealWrapper>
-        </div>
-      </section>
 
       <Divider variant="purple" />
 
